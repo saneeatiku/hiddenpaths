@@ -1,0 +1,8 @@
+method,mean_tv,max_tv,networks
+earliest,0.5993,0.8839,30
+contact_share,0.3725,0.5422,30
+foremost,0.4873,0.7239,30
+walks,0.2390,0.4931,30
+smc,0.0044,0.0104,30
+mcmc,0.0037,0.0073,30
+mcmc_no_tempering,0.0150,0.1418,30
