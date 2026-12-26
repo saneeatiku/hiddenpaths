@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "hiddenpaths: calibrated infector attribution on temporal contact networks"
+message: "If you use this software, please cite it."
+type: software
+version: 0.1.0
+date-released: 2026-12-26
+license: MIT
+authors:
+  - name: "Abdullahi Sani Atiku"
