@@ -37,7 +37,3 @@ samplers are seeded; timings depend on hardware.
 Outbreaks are simulated. Do not use this to assign blame to real people: see
 [ETHICS.md](ETHICS.md). Data terms: [DATA.md](DATA.md).
 
-## AI assistance
-Code, experiments and text were produced with Claude (Anthropic). Review them
-before presenting this work as your own research, and follow your venue's
-disclosure rules.
